@@ -1,0 +1,6 @@
+P001|Abdo Ashor|22|Male|01234567890|B-|Cairo, Nasr City
+P002|Mohamed Ali|45|Male|01012345678|A+|Cairo, Heliopolis
+P003|Fatma Hussein|32|Female|01123456789|O+|Giza, Dokki
+P004|Ahmed Salah|28|Male|01234567891|B+|Cairo, Maadi
+P005|Noura Mahmoud|55|Female|01056789012|AB+|Alexandria, Sidi Gaber
+P006|Youssef Sayed|62|Male|01167890123|A-|Cairo, Zamalek

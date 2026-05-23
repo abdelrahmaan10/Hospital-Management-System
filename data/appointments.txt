@@ -1,0 +1,6 @@
+A001|P001|D002|2026-05-12|09:30|Scheduled|Routine heart checkup
+A002|P002|D003|2026-05-12|11:00|Scheduled|Headache and dizzines
+A003|P003|D004|2026-05-13|08:30|Scheduled|Knee pain follow-up
+A004|P004|D002|2026-05-13|10:00|Scheduled|Blood pressure monitoring
+A005|P005|D002|2026-05-14|07:30|Scheduled|Pre-surgery consultation
+A006|P006|D006|2026-05-14|10:30|Scheduled|Skin allergy check

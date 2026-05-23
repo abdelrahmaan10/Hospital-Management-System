@@ -1,0 +1,4 @@
+admin|admin123|ADMIN|
+Doctor|Doctor123|DOCTOR|
+abdo|123|PATIENT|P001
+AbdoAshour|123|PATIENT|P001

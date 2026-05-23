@@ -1,0 +1,2 @@
+R001|P001|D002|2026-05-10|Hypertension|Lifestyle changes and medication|Amlodipine 5mg daily
+R002|P002|D003|2026-05-10|Normal chest X-ray|No treatment needed|None

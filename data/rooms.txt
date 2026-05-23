@@ -1,0 +1,8 @@
+101|General|Available||200
+102|General|Available||200
+103|General|Available||200
+201|Private|Available||500
+202|Private|Available||500
+301|ICU|Available||1500
+302|ICU|Available||1500
+401|Emergency|Available||1000
